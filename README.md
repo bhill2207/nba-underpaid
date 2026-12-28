@@ -35,6 +35,27 @@ Residual = actual salary − predicted salary, in $ millions.
 | Nikola Vučević | 2TM | 16.8 | 2.4 | −21.4 |
 | Cam Spencer | MEM | 16.7 | 2.4 | −21.2 |
 
+## Adding minutes per game
+
+The first model ignores playing time, so a second one adds minutes per game (MP) for the same 262 market-contract players.
+
+| Model | Equation: Salary ($M) = | R² |
+|---|---|---|
+| 1. Production only | −20.51 + 2.64 × GmSc36 | 0.441 |
+| 2. Production and minutes | −38.97 + 1.64 × GmSc36 + 1.29 × MP | 0.607 |
+
+| Most underpaid (model 2) | Team | MP | GmSc36 | Salary | Residual |
+|---|---|---|---|---|---|
+| LeBron James | LAL | 33.2 | 19.5 | 3.9 | −32.1 |
+| DeMar DeRozan | SAC | 31.2 | 17.0 | 2.4 | −26.9 |
+| Kevin Porter Jr. | MIL | 33.2 | 17.5 | 7.8 | −24.8 |
+| Deni Avdija | POR | 33.3 | 20.4 | 13.1 | −24.4 |
+| Ryan Rollins | MIL | 32.1 | 15.3 | 4.0 | −23.6 |
+
+Marvin Bagley III, Nikola Vučević and Cam Spencer drop out of the original top five, though Vučević is still sixth. Six players leave the original top ten: Bagley, Spencer, Gary Payton II, Brandon Williams, T.J. McConnell and Luka Garza. All six played under 24 minutes per game.
+
+Among players with similar per-36 Game Scores, each extra minute per game goes with about $1.3M more salary. This is a pattern, not cause and effect: teams may pay more for players who play more, but they may also play their highest-paid players more.
+
 ## Rookie contracts
 
 First-round picks are paid on a fixed scale set by draft slot, so they are kept out of the market line and compared against it afterward.
