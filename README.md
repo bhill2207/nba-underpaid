@@ -2,7 +2,7 @@
 
 Which NBA players are over- or underpaid relative to their on-court production?
 
-**By:** Drew Min and Ben Hill
+**By:** Drew Min and Ben Hill (worked on all parts together, commit history does not reflect contributions)
 
 **Tools:** Python (pandas, scikit-learn, matplotlib, plotly), SQL (SQLite), Jupyter
 
