@@ -100,5 +100,5 @@ Full results for all 320 players are in [`data/results.csv`](data/results.csv); 
 
 ## Next steps
 
-- Add minutes and age to the model, and try advanced stats (BPM, Win Shares) for defense.
+- Add age to the model, and try advanced stats (BPM, Win Shares) for defense.
 - Extend the model into a predictor for the 2027 free-agent class.
