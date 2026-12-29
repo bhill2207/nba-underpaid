@@ -2,9 +2,13 @@
 
 Which NBA players are over- or underpaid relative to their on-court production?
 
+### 🏀 [Try the live app](https://nba-underpaid-spn26pj7cneys9s5wzcjjd.streamlit.app)
+
+We built an interactive Streamlit app on top of our model. Look up any of the 320 players to see their actual vs. predicted salary, or rank them by most over- or underpaid. No install needed.
+
 **By:** Drew Min and Ben Hill (worked on all parts together, commit history does not reflect contributions)
 
-**Tools:** Python (pandas, scikit-learn, matplotlib, plotly), SQL (SQLite), Jupyter
+**Tools:** Python (pandas, scikit-learn, matplotlib, plotly), SQL (SQLite), Jupyter, Streamlit
 
 ## Key findings
 
@@ -94,6 +98,10 @@ A separate regression predicts per-36 Game Score from draft pick. Furthest above
 Full results for all 320 players are in [`data/results.csv`](data/results.csv), where `Predicted` and `Residual` are model 1 and `Predicted2` and `Residual2` are model 2. In the `Team` column, `2TM` means the player was on two teams that season. The code is in [`notebooks/analysis.ipynb`](notebooks/analysis.ipynb).
 
 ## How to run
+
+**App:** open the [live version](https://nba-underpaid-spn26pj7cneys9s5wzcjjd.streamlit.app), or run it locally from the project folder with `pip install -r requirements.txt` and then `streamlit run app.py`. The code is in [`app.py`](app.py).
+
+**Analysis notebook:**
 
 1. Clone the repo.
 2. Install the packages: `pip install jupyter pandas scikit-learn matplotlib plotly nbformat`
