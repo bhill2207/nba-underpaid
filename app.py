@@ -173,6 +173,7 @@ st.set_page_config(page_title="NBA Salary Lookup", page_icon="🏀")
 st.title("🏀 Who's overpaid in the NBA?")
 st.write("Look up a player to see how their salary compares with what their "
          "production and minutes predict.")
+st.caption("Built by [Drew Min](https://linkedin.com/in/drewmin) and [Ben Hill](https://www.linkedin.com/in/benjamin-hill-0a7aab395/)")
 
 data = load_data()
 lookup_tab, rankings_tab, method_tab = st.tabs(["Player lookup", "Rankings", "How it works"])
